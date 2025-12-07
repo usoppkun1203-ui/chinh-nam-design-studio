@@ -1,0 +1,5 @@
+{
+  "name": "Chinh Nam Design Studio",
+  "description": "Professional poster and ad generator using Gemini 3.0 Pro Image Preview. Features Fabric.js canvas for editing and automatic logo placement for Chính Nam Academy.",
+  "requestFramePermissions": []
+}
